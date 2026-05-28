@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+  --primary: #4ac3ff;
+  --primary-dark: #0c92e0;
+  --bg: #081b2d;
+  --card-bg: #112640;
+  --surface: #18304d;
+  --text-dark: #eef6ff;
+  --text-gray: #9ab3d1;
+  --text-light: #7d96b1;
+  --border: rgba(74, 195, 255, 0.18);
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.32);
+  --radius: 22px;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, rgba(74, 195, 255, 0.16), transparent 26%),
+                radial-gradient(circle at bottom right, rgba(88, 79, 255, 0.14), transparent 28%),
+                var(--bg);
+    color: var(--text-dark);
+    min-height: 100vh;
+}

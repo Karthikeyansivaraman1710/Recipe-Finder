@@ -1,0 +1,102 @@
+.meal-card{
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 20px 42px rgba(57, 25, 112, 0.18);
+    border: 1.5px solid rgba(255, 255, 255, 0.12);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.meal-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(232,87,42, 0.14);
+}
+ /*CARD IMAGE*/
+ .meal-card-image-wrapper{
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1/1;  
+    overflow: hidden;
+
+ }
+.meal-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+ 
+ .meal-card:hover .meal-card-image{
+    transform: scale(1.06);
+ }
+ /* ❤️ Favorite Button */
+.favorite-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.14);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(57, 25, 112, 0.18);
+  transition: transform 0.2s;
+}
+.favorite-btn:hover {
+  transform: scale(1.15);
+}
+.favorite-btn.favorited {
+  background: white;
+}
+ 
+/* ===========================
+   CARD INFO
+   =========================== */
+ 
+.meal-card-info {
+  padding: 14px 16px 16px;
+}
+ 
+.meal-card-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* adds "..." if title is too long */
+}
+ 
+.meal-card-meta {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+ 
+.tag {
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 50px;
+}
+ 
+.tag-area {
+  background: #f0f4ff;
+  color: #4a6cf7;
+}
+ 
+.meal-card-cta {
+  font-size: 0.82rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+ 
